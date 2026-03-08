@@ -1,0 +1,10 @@
+datasets 
+networkx 
+spacy 
+sentence-transformers 
+giotto-tda 
+gplearn 
+textstat 
+pandas 
+numpy 
+scikit-learn
